@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+/* Tell Tailwind what files to scan (v4 style) */
+@source "./index.html";
+@source "./src/**/*.{js,jsx,ts,tsx}";
